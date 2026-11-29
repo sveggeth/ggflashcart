@@ -6,7 +6,7 @@ style of an emulator front end. It is a patch for **EverDrive GG OS v9**
 the **Flash Gear Pro**, which is the cart it
 was developed and tested on.
 
-[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/ggflashcart)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-PayPal-0070ba?logo=paypal&logoColor=white)](https://buymeacoffee.com/sveggeth)
 
 ![The wheel, recorded in an emulator](docs/wheel.gif)
 
@@ -166,4 +166,4 @@ to go back to the plain OS at any time.
 ## Support
 
 If this made your Game Gear nicer to use, you can
-[buy me a coffee via PayPal](https://paypal.me/ggflashcart). Thank you!
+[buy me a coffee via PayPal](https://buymeacoffee.com/sveggeth). Thank you!
